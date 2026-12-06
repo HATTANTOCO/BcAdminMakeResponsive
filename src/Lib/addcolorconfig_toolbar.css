@@ -1,0 +1,56 @@
+@charset "utf-8";
+/**
+ * addcolor_3rd_toolbar.css
+ *
+ * ログイン画面および管理ツールバー用カラーカスタムCSS
+ *
+ * @package    BcAdminMakeResponsive
+ * @subpackage CSS
+ * @author     HATTA <https://hattantoco.com>
+ * @license    MIT License
+ * @link       https://github.com/HATTANTOCO
+ */
+
+/* 管理ツールバー */
+.bca-toolbar__users > ul > li.active > ul a:hover {
+    background-color: ADMINMAIN !important; 
+}
+
+/* ログイン画面 - テキストカラー */
+.bca-login__title {
+    color: ADMINMAIN; 
+}
+.bca-login-forgot-pass a {
+    color: ADMINMAIN; 
+}
+    
+/* ログイン画面 - ボタン背景（グラデーション） */
+.bca-btn-icon[data-bca-btn-type=login] {
+    background-image: linear-gradient(ADMINMAIN 10%, ADMINSUB 100%); 
+}
+.bca-btn-icon[data-bca-btn-type=login]:hover, .bca-btn-icon[data-bca-btn-type=login]:focus {
+    background-image: linear-gradient(ADMINSUB 10%, ADMINSUB 100%); 
+}
+.bca-btn[data-bca-btn-type=login] {
+    background-image: linear-gradient(ADMINMAIN 10%, ADMINSUB 100%); 
+}
+.bca-btn[data-bca-btn-type=login]:hover, .bca-btn[data-bca-btn-type=login]:focus {
+    background-image: linear-gradient(ADMINSUB 10%, ADMINSUB 100%); 
+}
+    
+/* ログイン画面 - フォーム・ボタン（ボーダー、シャドウ） */
+.bca-login-form-item .bca-textbox .bca-textbox__input:focus {
+    border-color: ADMINMAIN; 
+}
+.bca-btn:focus, .ui-dialog-buttonset button:focus, .button-small:focus {
+    box-shadow: 0 0 4px 0px ADMINMAIN; 
+}
+.bca-btn-icon[data-bca-btn-type=login] {
+    border: 1px solid ADMINSUB; 
+}
+.bca-btn-icon-text[data-bca-btn-type=login] {
+    border: 1px solid ADMINSUB; 
+}
+.bca-btn[data-bca-btn-type=login] {
+    border: 1px solid ADMINSUB; 
+}
